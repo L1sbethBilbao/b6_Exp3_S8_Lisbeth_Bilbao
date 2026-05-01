@@ -1,0 +1,12 @@
+# Oracle Cloud wallet (contiene credenciales; no versionar)
+Wallet_miQuintaBD/
+**/Wallet_*/
+
+**/target/
+**/.classpath
+**/.project
+**/.settings/
+**/.factorypath
+**/.idea/
+**/*.iml
+**/.vscode/
